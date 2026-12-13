@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+results/
+.cache/
+*.pkl
+.pytest_cache/
+
+# Generated experiment data (reproducible from the generator + fixed seeds)
+data/cases/
+data/cases_full/
